@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env.local
+npm-debug.log*
+.expo-server*.log
+debug.log
+shopify-github-upload.zip
+shopify/
